@@ -1,5 +1,13 @@
 import re
+import nltk
 from nltk.corpus import stopwords
+
+# Download stopwords if they don't exist
+try:
+    stopwords.words("english")
+except LookupError:
+    nltk.download("stopwords")
+
 
 def clean_text(text):
     text = text.lower()
