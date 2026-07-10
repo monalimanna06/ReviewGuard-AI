@@ -1,0 +1,6 @@
+{
+  "name": "ReviewGuard AI",
+  "description": "An AI-powered Fake Review Detection System that spots fraudulent reviews using advanced language models and ML pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
