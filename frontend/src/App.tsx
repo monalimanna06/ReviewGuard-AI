@@ -52,7 +52,7 @@ interface AnalysisResult {
 export default function App() {
   const [reviewText, setReviewText] = useState("");
   const [engineMode, setEngineMode] = useState<"gemini" | "fastapi">("gemini");
-  const [fastApiUrl, setFastApiUrl] = useState("http://127.0.0.1:8000/predict");
+  const [fastApiUrl, setFastApiUrl] = useState("https://reviewguard-ai-cmy3.onrender.com/predict");
   const [isLoading, setIsLoading] = useState(false);
   const [result, setResult] = useState<AnalysisResult | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
